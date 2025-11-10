@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tower Defense - Simple</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ui">
+    <div id="stats">
+      <div>Dinero: <span id="money">0</span></div>
+  <div>Vida Base: <span id="lives">10</span></div>
+      <div>Wave: <span id="wave">0</span></div>
+      <div><button id="startWave">Iniciar siguiente wave</button></div>
+    </div>
+    <div id="shop">
+      <div class="shop-item" data-type="shooter1">
+        <img src="img/shooter1.png" alt="shooter1">
+        <div>Torretita (Barata)<br>Coste: <span class="cost">40</span></div>
+      </div>
+      <div class="shop-item" data-type="shooter2">
+        <img src="img/shooter2.png" alt="shooter2">
+        <div>Torretota<br>Coste: <span class="cost">100</span></div>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="gameCanvas" width="800" height="480"></canvas>
+
+  <div id="instructions">
+    <h3>Instrucciones</h3>
+    <ul>
+      <li>Haz click en una torreta en la "tienda" y luego click en el mapa para colocarla.</li>
+      <li>Ganas 1 dinero cada 3 segundos. Matando enemigos recibes dinero adicional según su fuerza.</li>
+      <li>Pulsa "Iniciar siguiente wave" para lanzar la siguiente oleada o espera a que la anterior termine.</li>
+    </ul>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
